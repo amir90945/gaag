@@ -1,0 +1,11 @@
+import os
+
+BOT_TOKEN = os.getenv("BOT_TOKEN", "TOKEN_GOES_HERE").strip()
+ADMIN_ID = int(os.getenv("ADMIN_ID", "354678485"))
+ADMIN_IDS = [ADMIN_ID, 1194767335]
+PUBLIC_CHANNEL_ID = int(os.getenv("PUBLIC_CHANNEL_ID", "-1003987652473"))
+PRIVATE_CHANNEL_ID = int(os.getenv("PRIVATE_CHANNEL_ID", "-1003737619924"))
+BOT_USERNAME = os.getenv("BOT_USERNAME", "VordexFX_bot")
+DB_FILE = os.getenv("DB_FILE", "database.json")
+SESSION_TIMEOUT_MINUTES = int(os.getenv("SESSION_TIMEOUT_MINUTES", "30"))
+VIP_CHANNEL_ID = int(os.getenv("VIP_CHANNEL_ID", "-1009876543210"))

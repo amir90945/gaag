@@ -1,0 +1,139 @@
+{
+  "subscriptions": {},
+  "tickets": {},
+  "education": {},
+  "signals": [],
+  "users": {},
+  "faq": [],
+  "contests": [],
+  "referralLinks": {},
+  "admin_logs": [],
+  "pending_payments": {},
+  "settings": {
+    "price": 0,
+    "cardNumber": "",
+    "cardHolder": "",
+    "discountCodes": {
+      "100": [],
+      "50": [],
+      "30": [],
+      "20": [],
+      "10": []
+    },
+    "rewardItems": [
+      {
+        "id": 1,
+        "name": "کد تخفیف ۲۰٪ اشتراک",
+        "points": 120,
+        "discountPct": 20
+      },
+      {
+        "id": 2,
+        "name": "کد تخفیف ۱۰٪ اشتراک",
+        "points": 60,
+        "discountPct": 10
+      },
+      {
+        "id": 3,
+        "name": "بررسی سبک معاملاتی",
+        "points": 30,
+        "discountPct": 0
+      }
+    ],
+    "levels": [
+      {
+        "name": "🥉 برنزی",
+        "minPoints": 0
+      },
+      {
+        "name": "🥈 نقره‌ای",
+        "minPoints": 100
+      },
+      {
+        "name": "🥇 طلایی",
+        "minPoints": 200
+      },
+      {
+        "name": "💎 الماسی",
+        "minPoints": 500
+      }
+    ]
+  },
+  "vip_settings": {
+    "price": 150000,
+    "card_number": "6037-XXXX-XXXX-XXXX",
+    "owner_name": "OWNER NAME"
+  },
+  "vip_orders": [],
+  "discount_codes": {
+    "OFF10": 10,
+    "OFF20": 20
+  },
+  "discount_pools": {
+    "10": [],
+    "20": [],
+    "30": []
+  },
+  "used_discount_codes": [],
+  "discount_history": [],
+  "saas_config": {
+    "auto_vip_days": 30,
+    "discount_expire_days": 30
+  },
+  "user_points": {},
+  "leaderboard_history": [],
+  "chart_contest": {},
+  "candle_contest": {},
+  "lessons": [],
+  "symbols": {
+    "EURUSD": {
+      "pip_value": 10,
+      "pip_size": 0.0001
+    },
+    "GBPUSD": {
+      "pip_value": 10,
+      "pip_size": 0.0001
+    },
+    "USDJPY": {
+      "pip_value": 9.5,
+      "pip_size": 0.01
+    },
+    "XAUUSD": {
+      "pip_value": 1,
+      "pip_size": 0.1
+    },
+    "US100": {
+      "pip_value": 1,
+      "pip_size": 1
+    },
+    "US30": {
+      "pip_value": 1,
+      "pip_size": 1
+    },
+    "BTCUSD": {
+      "pip_value": 0.5,
+      "pip_size": 1
+    }
+  },
+  "user_leagues": {},
+  "missions": [
+    {
+      "id": 1,
+      "title": "Win 1 Contest",
+      "reward": 10
+    },
+    {
+      "id": 2,
+      "title": "Use Risk Calculator",
+      "reward": 5
+    },
+    {
+      "id": 3,
+      "title": "Join Chart Contest",
+      "reward": 5
+    }
+  ],
+  "user_missions": {},
+  "broadcast_logs": [],
+  "user_referrals": {}
+}
